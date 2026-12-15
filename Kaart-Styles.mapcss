@@ -3049,6 +3049,13 @@ way[highway=living_street]["name"][setting("name_setting")] {
     dashes: none;
 }
 
+/* Same for the dashed teal casing on living streets with motorcar=no: with the name highlight on, show a plain casing so only the name color shows. */
+way[highway=living_street][motorcar=no]["name"][setting("name_setting")] {
+    casing-dashes: none;
+    casing-color: #000000;
+    casing-width: 1;
+}
+
 
 /* -- UPDATE Road has name in Relation, will not style like a noraml "named" road */
 
