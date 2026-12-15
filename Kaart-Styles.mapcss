@@ -3044,6 +3044,11 @@ way|z22-[highway][setting("dynamic_hide_name")] {
     text: eval(tag("name"));
 }
 
+/* Living streets are normally drawn with a dashed pattern. When the name highlight is on, drop the dashes so only the name color shows. */
+way[highway=living_street]["name"][setting("name_setting")] {
+    dashes: none;
+}
+
 
 /* -- UPDATE Road has name in Relation, will not style like a noraml "named" road */
 
